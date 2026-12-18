@@ -1,0 +1,104 @@
+{
+    "client_id": "",
+    "activity_type": "playing",
+    "show_deck_name": true,
+    "show_when_idle": true,
+    "phrase_rotation_minutes": 10,
+    "activities": {
+        "review": [
+            "Is learning {lang}",
+            "Is grinding {lang}",
+            "Is rumbling through {lang}",
+            "Is cramming {lang}",
+            "Is battling {lang} flashcards",
+            "Is speedrunning {lang}",
+            "Is wrestling with {lang}",
+            "Is vibing with {lang}",
+            "Is surviving {lang}",
+            "Is leveling up in {lang}",
+            "Is suffering through {lang}",
+            "Is mastering {lang}... slowly",
+            "Is deep in a {lang} rabbit hole",
+            "Is fighting the {lang} review pile",
+            "Is pretending to understand {lang}",
+            "Is forgetting {lang} in real time",
+            "Is farming {lang} XP",
+            "Is in a toxic relationship with {lang}",
+            "Is pressing 'Again' on {lang}",
+            "Is getting humbled by {lang}",
+            "Is on a {lang} side quest",
+            "Is one card away from fluent {lang}",
+            "Is downloading {lang} into their brain",
+            "Is arguing with {lang} grammar",
+            "Is grinding flashcards",
+            "Is pressing 'Again' way too often",
+            "Is feeding the algorithm",
+            "Is in a spaced repetition coma",
+            "Is clicking 'Good' and hoping",
+            "Is outrunning the forgetting curve",
+            "Will touch grass after this deck"
+        ],
+        "overview": [
+            "Is staring at the {lang} deck",
+            "Is mentally preparing for {lang}",
+            "Is about to start {lang}... any second now",
+            "Is counting due {lang} cards in fear",
+            "Is gathering courage",
+            "Is one click away from studying",
+            "Is negotiating with the due count"
+        ],
+        "idle": [
+            "Browsing decks",
+            "Is choosing a deck",
+            "Is procrastinating in Anki",
+            "Is looking at the due count in fear",
+            "Is pretending to pick a deck",
+            "Is in the deck lobby",
+            "Is opening Anki and doing nothing"
+        ],
+        "adding": [
+            "Is adding {lang} cards",
+            "Is making new {lang} cards",
+            "Is crafting flashcards",
+            "Is creating future problems",
+            "Is adding cards they'll regret tomorrow",
+            "Is feeding the deck",
+            "Is making tomorrow's reviews worse"
+        ],
+        "browsing": [
+            "Is browsing cards",
+            "Is digging through the card pile",
+            "Is hunting for that one card",
+            "Is cleaning up the deck",
+            "Is organizing chaos",
+            "Is judging their old cards"
+        ],
+        "editing": [
+            "Is fixing a card",
+            "Is correcting past mistakes",
+            "Is editing a card for the 5th time"
+        ],
+        "stats": [
+            "Is admiring their stats",
+            "Is staring at the heatmap",
+            "Is checking the retention rate",
+            "Is flexing their review count",
+            "Is doing math on their streak"
+        ],
+        "options": [
+            "Is tweaking deck options",
+            "Is fine-tuning FSRS",
+            "Is min-maxing the algorithm",
+            "Is messing with the settings"
+        ],
+        "addons": [
+            "Is managing add-ons",
+            "Is installing even more add-ons",
+            "Is modding Anki"
+        ]
+    },
+    "auto_detect": true,
+    "skip_languages": [],
+    "deck_languages": {},
+    "anki_icon": "https://raw.githubusercontent.com/ankitects/anki/main/qt/installer/app/resources/anki.png"
+}

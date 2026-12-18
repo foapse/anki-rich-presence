@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.ankiaddon
+anki_rich_presence/meta.json
+assets/
